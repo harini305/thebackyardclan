@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.source/
+.vercel/
+docs/
+source-assets/
+original-assets/
+scripts/
+.env*
+!.env.example
+*.log
+.DS_Store
